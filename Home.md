@@ -12,9 +12,12 @@ The project actually is packman game. the purpose of the game is the packmans wi
 1. Map class- This class has two functions that converting pixeles cordinates to gps cordinates and gps cordinates to piexel cordinates.
 2. Gui class- This class is simply about showing the game in user graphic interface. The goal of the game is to eat all the packmans in the shortest time. You can run the game in 2 different ways. tou can add packmans and friut by clicking on the man and than you need to click "run game". The second option is to open the game from csv file by clicking on "Load file" and than click run. When you click run you can show the path each packman did to eat the fruits in the shortest time. Another option of the game is to export the game to kml file and to csv file by clicking "Export". There is another button calles "clear" that clear the screen.
 3. Main class- This is the class that runs the gui.
+
 ***Algo package: 
-1.	Algorithm class: this class includes the algorithm that suppose to run the player to eat as many fruits, and avoid the boxes and the ghosts as he can.
+1. Algorithm class: this class includes the algorithm that suppose to run the player to eat as many fruits, and avoid the boxes and the ghosts as he can.
 Algorithm description:
+
+
 
 Prerequisites:
 Installation a workspace that works with java is needed. You need to download the attached jar file called "jak".
