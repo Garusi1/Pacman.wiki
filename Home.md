@@ -1,9 +1,5 @@
 Welcome to the Pacman wiki!
-GIS PROJECT AND PACKMAN GAME
-For the ex-3 project get into GIS-CLASS-->EX_2-->SRC-->(GAME + GAME SOLUTION + GUI + MAINS) For the ex-3 diagram get into GIS-CLASS-->EX_2-->ex3_Diagram2
-Description:
-The project actually is about building gis infrastructure. The project includes some packages:
-Explanations of assignment 3 (Packman game):
+
 Description:
 The project actually is packman game. the purpose of the game is the packmans will eat the fruit at the shortest time, and avoid touching the boxes and the ghosts. It includes 3 main packages:
 ***Game components: This package includes 3 classes: 
